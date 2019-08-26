@@ -1,8 +1,8 @@
 Welcome to the INX-master-multi wiki!
 
 <h4>Accessing the API</h4>
-<p>To access MultiChain&#8217;s API, use the included <code>multichain-cli</code> command-line tool or any other JSON-RPC client with <a href="https://en.wikipedia.org/wiki/Basic_access_authentication">basic access authentication</a>. (MultiChain is compatible with any API library developed for Bitcoin Core.)</p>
-<p>The API credentials for each blockchain are stored in the <code>~/.multichain/[chain-name]/multichain.conf</code> file and read by <code>multichain-cli</code>. These credentials are randomly generated the first time that <code>multichaind</code> is called for that chain. (Note that you can change this <code>~/.multichain/</code> path using the <code>-datadir=</code> option, and <code>%APPDATA%\MultiChain\</code> is the equivalent on Windows.)</p>
+<p>To access InziderX API, use the included <code>inziderx-cli</code> command-line tool or any other JSON-RPC client with <a href="https://en.wikipedia.org/wiki/Basic_access_authentication">basic access authentication</a>. (InziderX is compatible with any API library developed for Bitcoin Core.)</p>
+<p>The API credentials for each blockchain are stored in the <code>~/.inziderx/[chain-name]/multichain.conf</code> file and read by <code>multichain-cli</code>. These credentials are randomly generated the first time that <code>multichaind</code> is called for that chain. (Note that you can change this <code>~/.multichain/</code> path using the <code>-datadir=</code> option, and <code>%APPDATA%\MultiChain\</code> is the equivalent on Windows.)</p>
 <p>You can use <code>multichain-cli</code> to send a single API command in the following form:</p>
 <p><code>multichain-cli [chain-name] [command] [parameters...]</code></p>
 <p>Alternatively, on Linux you can use <code>multichain-cli</code> in interactive mode, to send multiple commands in a single session:</p>
