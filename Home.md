@@ -1,26 +1,8 @@
 Welcome to the INX-master-multi wiki!
 
-
-<!doctype html>  
-
-<!--[if IEMobile 7 ]> <html lang="en-US" xmlns:fb="http://ogp.me/ns/fb#" xmlns:addthis="http://www.addthis.com/help/api-spec" class="no-js iem7"> <![endif]-->
-<!--[if lt IE 7 ]> <html lang="en-US" xmlns:fb="http://ogp.me/ns/fb#" xmlns:addthis="http://www.addthis.com/help/api-spec"  class="no-js ie6"> <![endif]-->
-<!--[if IE 7 ]>    <html lang="en-US" xmlns:fb="http://ogp.me/ns/fb#" xmlns:addthis="http://www.addthis.com/help/api-spec"  class="no-js ie7"> <![endif]-->
-<!--[if IE 8 ]>    <html lang="en-US" xmlns:fb="http://ogp.me/ns/fb#" xmlns:addthis="http://www.addthis.com/help/api-spec"  class="no-js ie8"> <![endif]-->
-<!--[if (gte IE 9)|(gt IEMobile 7)|!(IEMobile)|!(IE)]><!--><html lang="en-US" xmlns:fb="http://ogp.me/ns/fb#" xmlns:addthis="http://www.addthis.com/help/api-spec"  class="no-js"><!--<![endif]-->
-	
-	<head>
-		<meta charset="utf-8">
-		<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-		<title>MultiChain JSON-RPC API commands | MultiChain</title>	
-		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-  		<link rel="pingback" href="https://www.multichain.com/xmlrpc.php">
-
-		<!-- wordpress head functions -->
-				<script type="text/javascript">
-			window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/72x72\/","ext":".png","source":{"concatemoji":"https:\/\/www.multichain.com\/wp-includes\/js\/wp-emoji-release.min.js?ver=4.2.2"}};
-			!function(a,b,c){function d(a){var c=b.createElement("canvas"),d=c.getContext&&c.getContext("2d");return d&&d.fillText?(d.textBaseline="top",d.font="600 32px Arial","flag"===a?(d.fillText(String.fromCharCode(55356,56812,55356,56807),0,0),c.toDataURL().length>3e3):(d.fillText(String.fromCharCode(55357,56835),0,0),0!==d.getImageData(16,16,1,1).data[0])):!1}function e(a){var c=b.createElement("script");c.src=a,c.type="text/javascript",b.getElementsByTagName("head")[0].appendChild(c)}var f,g;c.supports={simple:d("simple"),flag:d("flag")},c.DOMReady=!1,c.readyCallback=function(){c.DOMReady=!0},c.supports.simple&&c.supports.flag||(g=function(){c.readyCallback()},b.addEventListener?(b.addEventListener("DOMContentLoaded",g,!1),a.addEventListener("load",g,!1)):(a.attachEvent("onload",g),b.attachEvent("onreadystatechange",function(){"complete"===b.readyState&&c.readyCallback()})),f=c.source||{},f.concatemoji?e(f.concatemoji):f.wpemoji&&f.twemoji&&(e(f.twemoji),e(f.wpemoji)))}(window,document,window._wpemojiSettings);
-		</script>
+<!doctype html>  	
+	<head>	
+		
 		<style type="text/css">
 img.wp-smiley,
 img.emoji {
@@ -35,147 +17,13 @@ img.emoji {
 	padding: 0 !important;
 }
 </style>
-<link rel='stylesheet' id='bootstrap-css'  href='https://www.multichain.com/wp-content/themes/wordpress-bootstrap-master/library/css/bootstrap.css?ver=1.0' type='text/css' media='all' />
-<link rel='stylesheet' id='wpbs-style-css'  href='https://www.multichain.com/wp-content/themes/wordpress-bootstrap-master/style.css?ver=1.0' type='text/css' media='all' />
-<link rel='stylesheet' id='wp-add-custom-css-css'  href='https://www.multichain.com?display_custom_css=css&#038;ver=4.2.2' type='text/css' media='all' />
-<script type='text/javascript' src='https://www.multichain.com/wp-includes/js/jquery/jquery.js?ver=1.11.2'></script><script>jQueryWP = jQuery;</script>
-<script type='text/javascript' src='https://www.multichain.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.2.1'></script>
-<script type='text/javascript' src='https://www.multichain.com/wp-content/themes/wordpress-bootstrap-master/library/js/bootstrap.min.js?ver=1.2'></script>
-<script type='text/javascript' src='https://www.multichain.com/wp-content/themes/wordpress-bootstrap-master/library/js/scripts.js?ver=1.2'></script>
-<script type='text/javascript' src='https://www.multichain.com/wp-content/themes/wordpress-bootstrap-master/library/js/modernizr.full.min.js?ver=1.2'></script>
-<link rel='canonical' href='https://www.multichain.com/developers/json-rpc-api/' />
-<link rel='shortlink' href='https://www.multichain.com/?p=83' />
-		<!-- end of wordpress head -->
-		<!-- IE8 fallback moved below head to work properly. Added respond as well. Tested to work. -->
-			<!-- media-queries.js (fallback) -->
-		<!--[if lt IE 9]>
-			<script src="http://css3-mediaqueries-js.googlecode.com/svn/trunk/css3-mediaqueries.js"></script>			
-		<![endif]-->
-
-		<!-- html5.js -->
-		<!--[if lt IE 9]>
-			<script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
-		<![endif]-->	
-		
-			<!-- respond.js -->
-		<!--[if lt IE 9]>
-		          <script type='text/javascript' src="http://cdnjs.cloudflare.com/ajax/libs/respond.js/1.4.2/respond.js"></script>
-		<![endif]-->	
-
-<script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-
-  ga('create', 'UA-1165533-16', 'auto');
-  ga('require', 'GTM-WXGZXVH');
-  ga('send', 'pageview');
-
-</script>
-
 	</head>
 	
 	<body class="page page-id-83 page-child parent-pageid-55 page-template page-template-page-full-width page-template-page-full-width-php">
 				
 		<header role="banner">
 				
-			<div class="navbar navbar-default navbar-fixed-top">
-				<div class="container">
-          
-					<div class="navbar-header">
-						<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-responsive-collapse">
-							<span class="icon-bar"></span>
-							<span class="icon-bar"></span>
-							<span class="icon-bar"></span>
-						</button>
-
-						<a class="navbar-brand" title="Open source blockchain platform" href="https://www.multichain.com"><img src="/assets/multichain-temp-logo-228x48.png" alt="MultiChain"></a>
-					</div>
-
-					<div class="collapse navbar-collapse navbar-responsive-collapse">
-						<ul id="menu-main" class="nav navbar-nav"><li id="menu-item-101" class="dropdown menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children"><a href="https://www.multichain.com/download-install/">Download<b class="caret"></b></a>
-<ul class="dropdown-menu">
-	<li id="menu-item-104" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/download-install/">Download and Install</a></li>
-	<li id="menu-item-102" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/getting-started/">Getting Started</a></li>
-	<li id="menu-item-5499" class="menu-item menu-item-type-custom menu-item-object-custom"><a href="https://github.com/MultiChain/multichain-explorer">MultiChain Explorer</a></li>
-	<li id="menu-item-2660" class="menu-item menu-item-type-custom menu-item-object-custom"><a href="https://github.com/MultiChain/multichain-web-demo">MultiChain Web Demo</a></li>
-	<li id="menu-item-5470" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/version-1/">MultiChain 1.0</a></li>
-	<li id="menu-item-3080" class="menu-item menu-item-type-custom menu-item-object-custom"><a href="https://github.com/MultiChain/multichain">Source Code</a></li>
-</ul>
-</li>
-<li id="menu-item-103" class="dropdown menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor current-menu-ancestor current-menu-parent current-page-parent current_page_parent current_page_ancestor menu-item-has-children"><a href="https://www.multichain.com/developers/">Developers<b class="caret"></b></a>
-<ul class="dropdown-menu">
-	<li id="menu-item-105" class="menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor current-page-parent"><a href="https://www.multichain.com/developers/">Developer overview</a></li>
-	<li id="menu-item-127" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/creating-connecting/">Creating and connecting</a></li>
-	<li id="menu-item-128" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/blockchain-parameters/">Blockchain parameters</a></li>
-	<li id="menu-item-129" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-83 current_page_item"><a href="https://www.multichain.com/developers/json-rpc-api/">API commands</a></li>
-	<li id="menu-item-3387" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/api-errors/">Error codes /messages</a></li>
-	<li id="menu-item-5451" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/smart-filters/">Smart filters</a></li>
-	<li id="menu-item-291" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/runtime-parameters/">Runtime parameters</a></li>
-	<li id="menu-item-3016" class="dropdown menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children"><a href="/developers/#tutorials">Tutorials<b class="caret"></b></a>
-	<ul class="dropdown-menu">
-		<li id="menu-item-3124" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/permissions-consensus/">Permissions consensus</a></li>
-		<li id="menu-item-3281" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/asset-reissuance/">Asset reissuance</a></li>
-		<li id="menu-item-3246" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/atomic-exchange-transactions/">Atomic exchanges</a></li>
-		<li id="menu-item-3017" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/stream-confidentiality/">Stream confidentiality</a></li>
-		<li id="menu-item-3196" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/external-key-management/">External key management</a></li>
-		<li id="menu-item-3075" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/multisignature-transactions/">Multisignatures</a></li>
-		<li id="menu-item-1757" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/raw-transactions/">Raw transactions</a></li>
-	</ul>
-</li>
-	<li id="menu-item-4324" class="dropdown menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children"><a href="/developers/#production">Production<b class="caret"></b></a>
-	<ul class="dropdown-menu">
-		<li id="menu-item-4416" class="menu-item menu-item-type-custom menu-item-object-custom"><a href="/developers/blockchain-parameters/#production">Production parameters</a></li>
-		<li id="menu-item-5314" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/performance-optimization/">Performance optimization</a></li>
-		<li id="menu-item-4412" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/upgrading-nodes-chains/">Node and chain upgrades</a></li>
-		<li id="menu-item-4433" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/backing-up-restoring-nodes/">Node backup and restore</a></li>
-		<li id="menu-item-4029" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/cold-nodes-wallets/">Cold nodes and wallets</a></li>
-		<li id="menu-item-4320" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/clustering-high-availability/">High availability clusters</a></li>
-	</ul>
-</li>
-	<li id="menu-item-1092" class="dropdown menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children"><a href="/developers/#advanced">Advanced topics<b class="caret"></b></a>
-	<ul class="dropdown-menu">
-		<li id="menu-item-130" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/permissions-management/">Permissions management</a></li>
-		<li id="menu-item-131" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/native-assets/">Native assets</a></li>
-		<li id="menu-item-2602" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/data-streams/">Data streams</a></li>
-		<li id="menu-item-5540" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/inline-metadata/">Inline metadata</a></li>
-		<li id="menu-item-925" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/address-key-format/">Address and key format</a></li>
-		<li id="menu-item-132" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/mining-block-signatures/">Block signatures</a></li>
-		<li id="menu-item-133" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/developers/peer-handshaking/">Peer-to-peer handshaking</a></li>
-	</ul>
-</li>
-	<li id="menu-item-5472" class="dropdown menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children"><a href="https://www.multichain.com/version-1/">MultiChain 1.0<b class="caret"></b></a>
-	<ul class="dropdown-menu">
-		<li id="menu-item-5473" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/version-1/json-rpc-api/">API commands</a></li>
-		<li id="menu-item-5475" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/version-1/blockchain-parameters/">Blockchain parameters</a></li>
-		<li id="menu-item-5474" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/version-1/runtime-parameters/">Runtime parameters</a></li>
-	</ul>
-</li>
-</ul>
-</li>
-<li id="menu-item-652" class="menu-item menu-item-type-custom menu-item-object-custom"><a href="/qa/">Q&#038;A</a></li>
-<li id="menu-item-315" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/blog/">Blog</a></li>
-<li id="menu-item-5715" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/enterprise/">Enterprise</a></li>
-<li id="menu-item-4781" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/pricing/">Pricing</a></li>
-<li id="menu-item-2550" class="dropdown menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children"><a href="https://www.multichain.com/platform-partners/">Partners<b class="caret"></b></a>
-<ul class="dropdown-menu">
-	<li id="menu-item-3825" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/platform-partners/">Platform partners</a></li>
-	<li id="menu-item-3826" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.multichain.com/product-partners/">Product partners</a></li>
-</ul>
-</li>
-<li id="menu-item-109" class="menu-item menu-item-type-post_type menu-item-object-page"><a target="_blank" href="http://twitter.com/CoinSciences"> </a></li>
-</ul>
-												<form class="navbar-form navbar-right" role="search" method="get" id="searchform" action="https://www.multichain.com/">
-							<div class="form-group">
-								<input name="s" id="s" type="text" class="search-query form-control" autocomplete="off" placeholder="Search" data-provide="typeahead" data-items="4" data-source=''>
-							</div>
-						</form>
-											</div>
-
-				</div> <!-- end .container -->
-			</div> <!-- end .navbar -->
-		
+					
 		</header> <!-- end header -->
 		
 		<div class="container">
