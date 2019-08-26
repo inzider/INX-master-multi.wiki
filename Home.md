@@ -1,49 +1,5 @@
 Welcome to the INX-master-multi wiki!
 
-<!doctype html>  	
-	<head>	
-		
-		<style type="text/css">
-img.wp-smiley,
-img.emoji {
-	display: inline !important;
-	border: none !important;
-	box-shadow: none !important;
-	height: 1em !important;
-	width: 1em !important;
-	margin: 0 .07em !important;
-	vertical-align: -0.1em !important;
-	background: none !important;
-	padding: 0 !important;
-}
-</style>
-	</head>
-	
-	<body class="page page-id-83 page-child parent-pageid-55 page-template page-template-page-full-width page-template-page-full-width-php">
-				
-		<header role="banner">
-				
-					
-		</header> <!-- end header -->
-		
-		<div class="container">
-			
-			<div id="content" class="clearfix row">
-			
-				<div id="main" class="col col-xs-12 col-lg-10 col-lg-offset-1 clearfix" role="main">
-
-										
-					<article id="post-83" class="clearfix post-83 page type-page status-publish hentry" role="article">
-						
-						<header>
-							
-							<div class="page-header"><h1>MultiChain JSON-RPC API commands</h1></div>
-						
-						</header> <!-- end article header -->
-					
-						<section class="post_content">
-							<p class="lead">Controlling MultiChain from the command line or your application</p>
-<p style="background:#ddf; padding:0.5em 1em; margin:1em -1em;"><em>Note: This page has been updated for MultiChain 2.0 &ndash; documentation for the <a href="/version-1/json-rpc-api/">MultiChain 1.0 API</a> is still available.</em></p>
 <h4>Accessing the API</h4>
 <p>To access MultiChain&#8217;s API, use the included <code>multichain-cli</code> command-line tool or any other JSON-RPC client with <a href="https://en.wikipedia.org/wiki/Basic_access_authentication">basic access authentication</a>. (MultiChain is compatible with any API library developed for Bitcoin Core.)</p>
 <p>The API credentials for each blockchain are stored in the <code>~/.multichain/[chain-name]/multichain.conf</code> file and read by <code>multichain-cli</code>. These credentials are randomly generated the first time that <code>multichaind</code> is called for that chain. (Note that you can change this <code>~/.multichain/</code> path using the <code>-datadir=</code> option, and <code>%APPDATA%\MultiChain\</code> is the equivalent on Windows.)</p>
