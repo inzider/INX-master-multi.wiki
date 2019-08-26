@@ -8,9 +8,7 @@ Welcome to the INX-master-multi wiki!
 <p>Alternatively, on Linux you can use <code>inziderx-cli</code> in interactive mode, to send multiple commands in a single session:</p>
 <p><code>inziderx-cli [chain-name]</code></p>
 <p>Each command is then entered in the <code>[command] [parameters...]</code> form. To end the session, type <code>bye</code>, <code>exit</code>, <code>quit</code> or <code>Control-D</code>.</p>
-<style>
-.enterprise {background:#fcf3cf;}
-</style>
+
 <div class="by-category">
 <h4>List of API commands by category &ndash; <a href="#" id="click-alphabetical">view alphabetically</a></h4>
 <p>All optional parameters below are denoted in <code>(round brackets)</code> with non-empty default values indicated after the <code>=</code> symbol. Any commands, parameters and functionality which require <a href="/enterprise/">MultiChain Enterprise</a> are <span class="enterprise">highlighted like this</span>. See also the list of <a href="/developers/api-errors/">error codes and messages</a>.</p>
