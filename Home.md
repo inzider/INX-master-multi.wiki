@@ -795,7 +795,7 @@ Welcome to the INX-master-multi wiki!
 </div>
 <div class="alphabetical" style="display:none;">
 <h4>Alphabetical list of API commands &ndash; <a href="#" id="click-by-category">view by category</a></h4>
-<p>All optional parameters below are denoted in <code>(round brackets)</code> with non-empty default values indicated after the <code>=</code> symbol. Any commands, parameters and functionality which require <a href="/enterprise/">MultiChain Enterprise</a> are <span class="enterprise">highlighted like this</span>. See also the list of <a href="/developers/api-errors/">error codes and messages</a>.</p>
+<p>All optional parameters below are denoted in <code>(round brackets)</code> with non-empty default values indicated after the <code>=</code> symbol.  See also the list of <a href="/developers/api-errors/">error codes and messages</a>.</p>
 <table>
 <tbody id="alphabetical-apis">
 <tr>
